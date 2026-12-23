@@ -1,0 +1,27 @@
+{
+    "name": "MakeCodeArcade-8-4",
+    "description": "",
+    "dependencies": {
+        "device": "*",
+        "pxt-side-scroller": "github:saito-programming/pxt-side-scroller#a5b73d18e727a4b7ed82ec2d2f66463ca44d83d5"
+    },
+    "files": [
+        "main.blocks",
+        "main.ts",
+        "README.md",
+        "assets.json",
+        "tilemap.g.jres",
+        "tilemap.g.ts"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "targetVersions": {
+        "target": "4.1.34",
+        "targetId": "arcade"
+    },
+    "supportedTargets": [
+        "arcade"
+    ],
+    "preferredEditor": "blocksprj"
+}
